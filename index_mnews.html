@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="es"><head><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W8K4FP8W"></script>
+<html 
+  lang="es"><head><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W8K4FP8W"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -807,7 +808,7 @@
 
     <!-- 1. Encabezado limpio para logo -->
     <header class="header-top">
-        <a href="index-mnews.html" class="logo-slot" id="logo-inicio">
+        <a href="index_mnews.html" class="logo-slot" id="logo-inicio">
             <img src="logomendozanews.png" alt="Logo">
         </a>
     </header>
@@ -850,7 +851,7 @@
     <section class="reclamo-panel" id="panel-reclamo">
         <div class="reclamo-inner">
             <strong>Canal de Reclamo Vecinal — Elegí un departamento. Tu reclamo será publicado en nuestras redes:</strong>
-            <div class="deptos-grid" id="lista-deptos"><button type="button" class="depto-btn">Maipú</button><button type="button" class="depto-btn">Guaymallén</button><button type="button" class="depto-btn">Godoy Cruz</button><button type="button" class="depto-btn">Las Heras</button><button type="button" class="depto-btn">Luján de Cuyo</button><button type="button" class="depto-btn">Capital</button><button type="button" class="depto-btn">San Martín</button><button type="button" class="depto-btn">Rivadavia</button><button type="button" class="depto-btn">Junín</button><button type="button" class="depto-btn">Santa Rosa</button><button type="button" class="depto-btn">La Paz</button><button type="button" class="depto-btn">Tunuyán</button><button type="button" class="depto-btn">Tupungato</button><button type="button" class="depto-btn">San Carlos</button><button type="button" class="depto-btn">San Rafael</button><button type="button" class="depto-btn">General Alvear</button><button type="button" class="depto-btn">Malargüe</button><button type="button" class="depto-btn">Maipú</button><button type="button" class="depto-btn">Guaymallén</button><button type="button" class="depto-btn">Godoy Cruz</button><button type="button" class="depto-btn">Las Heras</button><button type="button" class="depto-btn">Luján de Cuyo</button><button type="button" class="depto-btn">Capital</button><button type="button" class="depto-btn">San Martín</button><button type="button" class="depto-btn">Rivadavia</button><button type="button" class="depto-btn">Junín</button><button type="button" class="depto-btn">Santa Rosa</button><button type="button" class="depto-btn">La Paz</button><button type="button" class="depto-btn">Tunuyán</button><button type="button" class="depto-btn">Tupungato</button><button type="button" class="depto-btn">San Carlos</button><button type="button" class="depto-btn">San Rafael</button><button type="button" class="depto-btn">General Alvear</button><button type="button" class="depto-btn">Malargüe</button></div>
+            <div class="deptos-grid" id="lista-deptos"></div>
 
             <div class="reclamo-form" id="form-reclamo">
                 <p id="info-depto" style="margin: 0 0 10px; font-weight: 700; color: var(--brand-dark);"></p>
@@ -1464,12 +1465,10 @@ Segundo párrafo..."></textarea>
                     (est.cuerpo && est.cuerpo.trim()) ||
                     est.fotoNotaDataUrl
                 );
-                if (est.editorAbierto || tieneContenido) {
-                    document.getElementById("editor-overlay").classList.add("abierto");
-                    if (tieneContenido) {
-                        document.getElementById("editor-aviso").textContent =
-                            "Borrador recuperado automáticamente para que no pierdas tu edición.";
-                    }
+               if (tieneContenido) {
+                    document.getElementById("editor-aviso").textContent =
+                        "Borrador recuperado automáticamente: abrí el editor con la clave para continuar.";
+                }
                 }
                 return tieneContenido;
             } catch (_) {
@@ -1625,6 +1624,7 @@ Segundo párrafo..."></textarea>
         });
 
         const gridDeptos = document.getElementById("lista-deptos");
+        gridDeptos.innerHTML = "";
         departamentos.forEach(dep => {
             const btn = document.createElement("button");
             btn.type = "button";
