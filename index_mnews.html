@@ -1104,14 +1104,14 @@
 
     <!-- Cierre institucional -->
     <footer class="footer-mmm">
-        <div class="footer-marca">Mnews • Portal Mendoza</div>
-        <div class="footer-red">Red Mendoza Multimedios (M.M.M.)</div>
+        <div class="footer-marca">Mendoza News </div>
+        <div class="footer-red">Red Mendoza Multimedios</div>
         <div class="footer-lugar">Mendoza, Argentina</div>
         <div class="footer-pauta">Periodismo Joven </div>
     </footer>
 
     <!-- Contenedor oculto fijo con los 5 editores (nombre + foto circular) -->
-    <div id="catalogo-editores-oculto" style="display: none;" aria-hidden="true"><div class="editor-ficha" data-nombre="Ailén Mc Namara" data-foto="ailen-mc-namara.png"></div>
+    <div id="cata-editores-oculto" style="display: none;" aria-hidden="true"><div class="editor-ficha" data-nombre="Ailén Mc Namara" data-foto="ailen-mc-namara.png"></div>
         <div class="editor-ficha" data-nombre="Agustín Basualdo" data-foto="agustin-basualdo.png"></div>
         <div class="editor-ficha" data-nombre="Laura Zocco" data-foto="laura-zocco.png"></div>
         <div class="editor-ficha" data-nombre="Analía Coll" data-foto="analia-coll.png"></div>
@@ -1123,7 +1123,7 @@
     "sec": "General",
     "titulo": "Impulsan circuitos de cercanía y canales directos para vecinos en Mendoza",
     "bajada": "La iniciativa busca acercar información útil, reportes barriales y presencia de comercios locales en un mismo espacio.",
-    "autor": "Redacción mnews",
+    "autor": "Redacción Mendoza News",
     "autorFoto": "redaccion-mnews.jpg",
     "fecha": "Martes 1 de Diciembre de 2026",
     "img": "imagenes/portada-general.jpg",
@@ -1711,7 +1711,7 @@ Segundo párrafo..."></textarea>
         }
 
         document.getElementById("btn-volver-portada").addEventListener("click", mostrarPortadaGrilla);
-        document.getElementById("logo-inicio").addEventListener("click", e => {
+        document.getElementById("-inicio").addEventListener("click", e => {
             if (document.getElementById("lector-enmarcado").classList.contains("activa")) {
                 e.preventDefault();
                 mostrarPortadaGrilla();
@@ -2397,7 +2397,7 @@ Segundo párrafo..."></textarea>
                     ctx.fillStyle = "#0f172a";
                     ctx.font = "800 34px system-ui, -apple-system, Segoe UI, Arial, sans-serif";
                     ctx.textAlign = "center";
-                    ctx.fillText("mnews • Portal Mendoza", W / 2, logoBoxY + 68);
+                    ctx.fillText("Mendoza News", W / 2, logoBoxY + 68);
                     ctx.textAlign = "left";
                 }
 
@@ -2518,7 +2518,7 @@ Segundo párrafo..."></textarea>
 <body>
     <div class="wrap">
         <div class="top-links">
-            <a href="index_mnews.html">&larr; Volver a mnews</a>
+            <a href="index_mnews.html">&larr; Volver a Mendoza News</a>
             <a href="index.html">Portal Principal MMM</a>
         </div>
         <span class="sec">${escaparHtml(datos.sec)}</span>
@@ -2531,7 +2531,7 @@ ${imgTag}
         <div class="cuerpo">
 ${parrafosHtml}
         </div>
-        <div class="pie-nota">mnews • Portal Mendoza — Red Mendoza Multimedios (M.M.M.)</div>
+        <div class="pie-nota">Mendoza Mews  —  Mendoza Multimedios </div>
     </div>
 </body>
 </html>`;
@@ -2580,7 +2580,7 @@ ${parrafosHtml}
 
             const sec = document.getElementById("ed-seccion").value;
             const bajada = document.getElementById("ed-bajada").value.trim();
-            const autor = document.getElementById("ed-autor").value.trim() || "Redacción mnews";
+            const autor = document.getElementById("ed-autor").value.trim() || "Redacción Mendoza News";
             const fecha = document.getElementById("ed-fecha").value.trim() || formatearFechaActualEs(new Date());
             const parrafos = document.getElementById("ed-cuerpo").value
                 .split(/\n\s*\n/)
